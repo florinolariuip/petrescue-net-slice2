@@ -1,0 +1,1540 @@
+/Users/florinolariu/Downloads/petrescue-net-slice2/src/PetRescue.Medical.Api/PetRescue.Medical.Api.csproj : warning NU1510: PackageReference Microsoft.Extensions.Http will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.
+/Users/florinolariu/Downloads/petrescue-net-slice2/src/PetRescue.Medical.Api/PetRescue.Medical.Api.csproj : warning NU1510: PackageReference Microsoft.Extensions.Http will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://0.0.0.0:5102
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Users/florinolariu/Downloads/petrescue-net-slice2/src/PetRescue.Medical.Api
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 378.7598ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 378.7566ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 122.4215ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 386.0763ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 386.079ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 128.5417ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 19.9379ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 20.0099ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 18.7743ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 18.8263ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 13.1432ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 13.2208ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 13.42ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 13.4641ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 15.5417ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 15.5771ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 27.3308ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 27.3845ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 27.8071ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 27.8482ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 28.0428ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 28.0926ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 28.7049ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 28.7517ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 26.0332ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 26.0735ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 13.5053ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 13.6399ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 20.0245ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 20.0867ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 20.6574ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 20.8456ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 48.1354ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 48.2194ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 58.1996ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 58.2697ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 63.0659ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 63.1291ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 58.3119ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 58.3652ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 55.1942ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 55.2477ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 73.7505ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 73.7864ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 66.3445ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 66.4009ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 84.6872ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 84.7296ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 74.9931ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 75.0348ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 59.0307ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 59.078ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 77.5672ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 77.6239ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 59.8931ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 59.928ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 35.1435ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 35.1755ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 84.2746ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 84.3304ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 38.0715ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 38.1308ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 83.839ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 83.9027ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 68.4955ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 68.5404ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 52.4277ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 75.4088ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 52.4597ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 75.4465ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 57.449ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 57.493ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 59.2076ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 59.2355ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 102.4977ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 64.1507ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 102.5278ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 64.1885ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 90.1436ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 90.1902ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 45.5421ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 45.5761ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 58.1091ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 58.1445ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 76.0888ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 76.1072ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 74.5135ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 74.5361ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 76.9451ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 76.9767ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 75.3953ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 86.8704ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 75.4397ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 86.8898ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 76.9008ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 77.1499ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 41.1805ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 41.2187ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 44.524ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 44.5604ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 46.5795ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 46.6164ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 44.9689ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 45.0005ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 48.7236ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 48.7451ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 50.0777ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 49.6694ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 49.6862ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 49.9984ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 50.0126ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 50.2106ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 62.4ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 62.4306ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 19.0903ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 19.1196ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 65.7197ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 51.5764ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 65.7502ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 51.5958ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 34.0786ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 34.0964ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 21.3332ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 21.4229ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 19.5623ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 19.5932ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 55.8801ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 55.913ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 79.0812ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 79.1285ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 81.5202ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 81.5457ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 107.5761ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 118.0505ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 118.1021ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 107.619ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 157.8559ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 157.8781ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 128.2537ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 128.2856ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 130.607ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 130.6427ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 120.0857ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 120.1681ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 110.4921ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 110.5098ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 110.3628ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 110.393ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 111.9633ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 112.012ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 132.4284ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 132.4601ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 122.1238ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 122.1537ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 130.6392ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 130.6698ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 128.038ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 128.0588ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 109.9637ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 109.9907ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 130.9897ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 131.0219ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 129.4587ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 129.5005ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 133.477ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 133.4915ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 108.014ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 108.0412ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 132.4845ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 132.5703ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 141.502ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 141.5371ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 140.4018ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 137.693ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 140.4413ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 137.7297ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 137.2925ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 137.3759ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 140.1203ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 140.1427ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 119.8198ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 119.8436ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 131.9066ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 131.9468ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 120.3733ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 120.4046ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 105.5711ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 105.5962ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 123.5572ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 123.5864ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 142.309ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 142.3384ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 10.0272ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 10.1721ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 6.9575ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 7.0369ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 10.8094ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 10.8567ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 11.0325ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 11.1257ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 12.1711ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 12.3917ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 10.4713ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 10.5272ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 10.7478ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 10.8033ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 4.2313ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 4.2986ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 4.47ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 4.5143ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 5.4198ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 5.4624ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 4.4352ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 4.4857ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 9.6182ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 9.6689ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 8.8067ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 8.848ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 8.7288ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 8.7603ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 9.1765ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 9.2115ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 32.3222ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 32.3649ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 33.1577ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 33.2029ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 41.4397ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 41.4552ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 52.9711ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 52.3425ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 52.9965ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 52.3622ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 54.5354ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 54.5595ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 61.9449ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 61.97ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 86.174ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 86.1969ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 72.1232ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 72.1688ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 45.607ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 45.6432ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 51.7378ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 51.7577ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 44.8246ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 44.8443ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 60.8007ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 60.8202ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 72.5435ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 72.5669ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 74.7339ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 74.7658ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 52.8077ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 52.8342ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 61.5808ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 61.6155ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 49.3226ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 49.3514ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 51.3875ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 51.4021ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 31.6324ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 31.6504ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 53.5156ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 53.5479ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 68.7823ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 68.8013ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 86.2187ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 40.1005ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 86.233ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 40.1166ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 109.4401ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 109.4704ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 108.4781ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 108.5052ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 85.0714ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 85.1126ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 68.0317ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 68.0562ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 62.1017ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 62.1244ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 55.3265ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 55.3522ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 54.5667ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 54.5777ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:5101/internal/animals/species-map
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 29.9528ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 29.9628ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 30.259ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 30.2783ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 91.266ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 91.2971ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 86.8474ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 86.876ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 40.6165ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 40.6476ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 95.6408ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 95.669ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 119.9962ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 120.0107ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 95.5307ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 95.5627ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 38.4348ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 38.4576ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 38.9462ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 38.9658ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 41.9185ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 41.9668ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 46.2798ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 46.4552ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 46.9265ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 46.9556ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 47.4641ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 47.5086ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 31.9343ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 32.0593ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 23.2338ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 23.2595ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 48.5255ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 48.5461ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 91.5055ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 93.8057ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 102.7776ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 102.802ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 78.7716ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 78.7852ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 99.749ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 81.9871ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 99.7725ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 82.0707ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 81.1019ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 81.1278ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 102.5975ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 102.623ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 94.2777ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 86.9481ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 94.3108ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 86.9701ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 88.9384ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 88.9669ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 103.5945ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 103.6148ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 71.6014ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 71.632ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 72.1916ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 72.229ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 72.856ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 72.89ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 105.44ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 105.4572ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 77.9075ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 77.9315ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 93.3495ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 93.3753ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 142.6135ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 163.5343ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 163.5917ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 142.6657ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 137.9979ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 138.1492ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 141.438ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 141.4571ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 141.4458ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 141.4811ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 141.9373ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 141.9786ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 148.6599ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 148.6751ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 131.5962ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 131.614ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 154.5173ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 154.5404ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 141.8364ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 155.3515ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 141.8953ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 155.3665ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 146.8553ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 146.8761ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 154.4263ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 168.352ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 168.3732ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 154.5438ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.ClientHandler[101]
+      Received HTTP response headers after 154.574ms - 200
+info: System.Net.Http.HttpClient.AnimalsClient.LogicalHandler[101]
+      End processing HTTP request after 154.602ms - 200
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...

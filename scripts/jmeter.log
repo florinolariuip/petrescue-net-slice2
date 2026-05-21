@@ -1,0 +1,303 @@
+2026-05-18 06:32:36,883 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-05-18 06:32:36,895 INFO o.a.j.JMeter: Loading user properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/user.properties
+2026-05-18 06:32:36,896 INFO o.a.j.JMeter: Loading system properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/system.properties
+2026-05-18 06:32:36,896 INFO o.a.j.JMeter: Setting JMeter property: users=80
+2026-05-18 06:32:36,897 INFO o.a.j.JMeter: Setting JMeter property: rampUp=5
+2026-05-18 06:32:36,897 INFO o.a.j.JMeter: Setting JMeter property: duration=60
+2026-05-18 06:32:36,897 INFO o.a.j.JMeter: Setting JMeter property: baseUrl=http://localhost:8080
+2026-05-18 06:32:36,897 INFO o.a.j.JMeter: Setting JMeter property: resultFile=/Users/florinolariu/Downloads/petrescue-net-slice2/scripts/results/jtl_20260518_022325/s5_optimized_80u_r2.jtl
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: Version 5.6.3
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: java.version=21.0.11
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: os.name=Mac OS X
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: os.arch=aarch64
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: os.version=26.5
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: java.awt.headless=true
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-05-18 06:32:36,900 INFO o.a.j.JMeter: Available Processors =14
+2026-05-18 06:32:36,906 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-05-18 06:32:36,906 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-05-18 06:32:36,906 INFO o.a.j.JMeter: JMeterHome=/opt/homebrew/Cellar/jmeter/5.6.3/libexec
+2026-05-18 06:32:36,906 INFO o.a.j.JMeter: user.dir  =/Users/florinolariu/Downloads/petrescue-net-slice2/scripts
+2026-05-18 06:32:36,906 INFO o.a.j.JMeter: PWD       =/Users/florinolariu/Downloads/petrescue-net-slice2/scripts
+2026-05-18 06:32:36,911 INFO o.a.j.JMeter: IP: 127.0.0.1 Name: Florins-MacBook-Pro.local FullName: localhost
+2026-05-18 06:32:36,927 INFO o.a.j.s.FileServer: Default base='/Users/florinolariu/Downloads/petrescue-net-slice2/scripts'
+2026-05-18 06:32:36,928 INFO o.a.j.s.FileServer: Set new base='/Users/florinolariu/Downloads/petrescue-net-slice2/scripts/../jmeter'
+2026-05-18 06:32:36,992 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-05-18 06:32:37,004 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-05-18 06:32:37,005 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-05-18 06:32:37,006 INFO o.a.j.s.SaveService: Loading file: /Users/florinolariu/Downloads/petrescue-net-slice2/scripts/../jmeter/s5.jmx
+2026-05-18 06:32:37,030 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-18 06:32:37,030 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-18 06:32:37,030 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-18 06:32:37,030 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-18 06:32:37,030 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-05-18 06:32:37,030 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-05-18 06:32:37,038 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-05-18 06:32:37,043 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-05-18 06:32:37,043 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-05-18 06:32:37,043 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-05-18 06:32:37,045 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-05-18 06:32:37,045 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-05-18 06:32:37,065 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-18 06:32:37,103 INFO o.a.j.JMeter: Running test (1779075157103)
+2026-05-18 06:32:37,109 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : LoadGenerator
+2026-05-18 06:32:37,109 INFO o.a.j.e.StandardJMeterEngine: Starting 80 threads for group LoadGenerator.
+2026-05-18 06:32:37,109 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-18 06:32:37,109 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=80 ramp-up=5 delayedStart=false
+2026-05-18 06:32:37,111 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-1
+2026-05-18 06:32:37,118 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Florins-MacBook-Pro.local
+2026-05-18 06:32:37,119 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-05-18 06:32:37,120 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-05-18 06:32:37,121 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-05-18 06:32:37,122 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-05-18 06:32:37,122 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-05-18 06:32:37,122 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-05-18 06:32:37,122 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-05-18 06:32:37,183 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-2
+2026-05-18 06:32:37,237 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-3
+2026-05-18 06:32:37,307 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-4
+2026-05-18 06:32:37,371 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-5
+2026-05-18 06:32:37,424 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-6
+2026-05-18 06:32:37,491 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-7
+2026-05-18 06:32:37,550 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-8
+2026-05-18 06:32:37,613 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-9
+2026-05-18 06:32:37,677 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-10
+2026-05-18 06:32:37,740 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-11
+2026-05-18 06:32:37,802 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-12
+2026-05-18 06:32:37,865 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-13
+2026-05-18 06:32:37,931 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-14
+2026-05-18 06:32:37,994 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-15
+2026-05-18 06:32:38,056 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-16
+2026-05-18 06:32:38,118 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-17
+2026-05-18 06:32:38,180 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-18
+2026-05-18 06:32:38,244 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-19
+2026-05-18 06:32:38,306 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-20
+2026-05-18 06:32:38,369 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-21
+2026-05-18 06:32:38,432 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-22
+2026-05-18 06:32:38,496 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-23
+2026-05-18 06:32:38,558 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-24
+2026-05-18 06:32:38,627 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-25
+2026-05-18 06:32:38,684 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-26
+2026-05-18 06:32:38,751 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-27
+2026-05-18 06:32:38,811 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-28
+2026-05-18 06:32:38,877 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-29
+2026-05-18 06:32:38,943 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-30
+2026-05-18 06:32:39,001 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-31
+2026-05-18 06:32:39,063 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-32
+2026-05-18 06:32:39,127 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-33
+2026-05-18 06:32:39,191 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-34
+2026-05-18 06:32:39,252 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-35
+2026-05-18 06:32:39,318 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-36
+2026-05-18 06:32:39,377 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-37
+2026-05-18 06:32:39,443 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-38
+2026-05-18 06:32:39,509 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-39
+2026-05-18 06:32:39,572 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-40
+2026-05-18 06:32:39,631 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-41
+2026-05-18 06:32:39,692 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-42
+2026-05-18 06:32:39,756 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-43
+2026-05-18 06:32:39,818 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-44
+2026-05-18 06:32:39,884 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-45
+2026-05-18 06:32:39,944 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-46
+2026-05-18 06:32:40,007 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-47
+2026-05-18 06:32:40,077 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-48
+2026-05-18 06:32:40,135 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-49
+2026-05-18 06:32:40,197 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-50
+2026-05-18 06:32:40,261 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-51
+2026-05-18 06:32:40,324 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-52
+2026-05-18 06:32:40,386 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-53
+2026-05-18 06:32:40,449 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-54
+2026-05-18 06:32:40,511 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-55
+2026-05-18 06:32:40,575 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-56
+2026-05-18 06:32:40,637 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-57
+2026-05-18 06:32:40,700 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-58
+2026-05-18 06:32:40,763 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-59
+2026-05-18 06:32:40,826 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-60
+2026-05-18 06:32:40,895 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-61
+2026-05-18 06:32:40,952 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-62
+2026-05-18 06:32:41,017 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-63
+2026-05-18 06:32:41,085 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-64
+2026-05-18 06:32:41,143 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-65
+2026-05-18 06:32:41,205 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-66
+2026-05-18 06:32:41,268 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-67
+2026-05-18 06:32:41,331 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-68
+2026-05-18 06:32:41,394 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-69
+2026-05-18 06:32:41,457 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-70
+2026-05-18 06:32:41,520 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-71
+2026-05-18 06:32:41,584 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-72
+2026-05-18 06:32:41,645 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-73
+2026-05-18 06:32:41,709 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-74
+2026-05-18 06:32:41,778 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-75
+2026-05-18 06:32:41,835 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-76
+2026-05-18 06:32:41,898 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-77
+2026-05-18 06:32:41,966 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-78
+2026-05-18 06:32:42,029 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-79
+2026-05-18 06:32:42,097 INFO o.a.j.t.JMeterThread: Thread started: LoadGenerator 1-80
+2026-05-18 06:33:00,001 INFO o.a.j.r.Summariser: summary + 732738 in 00:00:23 = 32001.5/s Avg:     2 Min:     0 Max:   232 Err:     0 (0.00%) Active: 80 Started: 80 Finished: 0
+2026-05-18 06:50:03,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-42
+2026-05-18 06:50:03,833 INFO o.a.j.r.Summariser: summary + 788759 in 00:17:04 =  770.4/s Avg:     2 Min:     1 Max:   160 Err:     0 (0.00%) Active: 80 Started: 80 Finished: 0
+2026-05-18 06:50:03,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-58
+2026-05-18 06:50:03,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-12
+2026-05-18 06:50:03,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-65
+2026-05-18 06:50:03,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-23
+2026-05-18 06:50:03,963 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-65
+2026-05-18 06:50:03,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-49
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-6
+2026-05-18 06:50:03,963 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-23
+2026-05-18 06:50:03,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-46
+2026-05-18 06:50:03,857 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-45
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-8
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-17
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-47
+2026-05-18 06:50:03,963 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-8
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-59
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-29
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-59
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-17
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-1
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-29
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-75
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-1
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-31
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-75
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-32
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-37
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-15
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-15
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-32
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-13
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-13
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-72
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-72
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-34
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-34
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-60
+2026-05-18 06:50:03,965 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-60
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-4
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-48
+2026-05-18 06:50:03,965 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-4
+2026-05-18 06:50:03,965 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-48
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-19
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-71
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-71
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-68
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-19
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-68
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-69
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-57
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-40
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-36
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-57
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-30
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-63
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-30
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-25
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-63
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-78
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-28
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-78
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-25
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-16
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-16
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-54
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-7
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-21
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-7
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-18
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-21
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-44
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-33
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-22
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-44
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-33
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-74
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-74
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-61
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-76
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-53
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-61
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-43
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-41
+2026-05-18 06:50:03,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-39
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-14
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-39
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-10
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-14
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-26
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-26
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-10
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-9
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-79
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-80
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-9
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-77
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-80
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-20
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-11
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-51
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-38
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-67
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-64
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-38
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-2
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-64
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-62
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-2
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-70
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-56
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-35
+2026-05-18 06:50:03,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-55
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-56
+2026-05-18 06:50:03,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-24
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-35
+2026-05-18 06:50:03,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-52
+2026-05-18 06:50:03,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-50
+2026-05-18 06:50:03,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-3
+2026-05-18 06:50:03,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-5
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-5
+2026-05-18 06:50:03,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-73
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-50
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-3
+2026-05-18 06:50:03,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-27
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-42
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-73
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-27
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-52
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-24
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-55
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-70
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-62
+2026-05-18 06:50:03,968 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-67
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-51
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-20
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-11
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-79
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-41
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-77
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-43
+2026-05-18 06:50:03,967 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-76
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-22
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-53
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-28
+2026-05-18 06:50:03,966 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-40
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-69
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-36
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-37
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-31
+2026-05-18 06:50:03,964 INFO o.a.j.r.Summariser: summary = 1521497 in 00:17:27 = 1453.6/s Avg:     2 Min:     0 Max:   232 Err:     0 (0.00%)
+2026-05-18 06:50:03,964 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-47
+2026-05-18 06:50:03,970 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: LoadGenerator 1-66
+2026-05-18 06:50:03,963 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-45
+2026-05-18 06:50:03,963 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-46
+2026-05-18 06:50:03,963 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-12
+2026-05-18 06:50:03,963 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-58
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-54
+2026-05-18 06:50:03,969 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-18
+2026-05-18 06:50:03,970 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-49
+2026-05-18 06:50:03,970 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-66
+2026-05-18 06:50:03,970 INFO o.a.j.t.JMeterThread: Thread finished: LoadGenerator 1-6
+2026-05-18 06:50:03,970 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-05-18 06:50:03,971 INFO o.a.j.r.Summariser: summary +     79 in 00:00:00 =  572.5/s Avg:   179 Min:   160 Max:   182 Err:     0 (0.00%) Active: 0 Started: 80 Finished: 80
+2026-05-18 06:50:03,971 INFO o.a.j.r.Summariser: summary = 1521576 in 00:17:27 = 1453.5/s Avg:     2 Min:     0 Max:   232 Err:     0 (0.00%)
